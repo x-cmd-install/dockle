@@ -58,12 +58,12 @@ x install dockle
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-21 | 0 | 3 | 4 | 0 | 0 | 8 |
-| 90d | 2026-09-21 | 0 | 3 | 4 | 0 | 0 | 8 |
-| last180d | 2026-06-23 | 0 | 15 | 13 | 0 | 0 | 15 |
-| 360d | 2025-12-25 | 0 | 18 | 14 | 0 | 2 | 19 |
-| last720d | 2024-12-30 | 1 | 24 | 14 | 1 | 9 | 27 |
+| 30d | 2026-11-21 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-22 | 0 | 3 | 4 | 0 | 0 | 8 |
+| 90d | 2026-09-22 | 0 | 3 | 4 | 0 | 0 | 8 |
+| last180d | 2026-06-24 | 0 | 15 | 13 | 0 | 0 | 15 |
+| 360d | 2025-12-26 | 0 | 18 | 14 | 0 | 2 | 19 |
+| last720d | 2024-12-31 | 1 | 24 | 14 | 1 | 9 | 27 |
 
 ## Release 资产
 
@@ -93,14 +93,6 @@ x install dockle
 | [dockle_0.4.15_macOS-64bit.tar.gz](https://github.com/goodwithtech/dockle/releases/download/v0.4.15/dockle_0.4.15_macOS-64bit.tar.gz) | 7.3 MiB | `native/darwin/x64` |
 | [dockle_0.4.15_macOS-ARM64.tar.gz](https://github.com/goodwithtech/dockle/releases/download/v0.4.15/dockle_0.4.15_macOS-ARM64.tar.gz) | 6.9 MiB | `native/darwin/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dockle) 上共有 **12** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.4.15` | ✅ latest |
-
 ## 改进这些数据
 
 dockle 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dockle` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +102,4 @@ dockle 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:45:03Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:41:26Z._
