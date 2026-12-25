@@ -141,3 +141,27 @@
     - boxjake.romero@protonmail.com
   categories:
     - development
+- repo: vaur
+  srcname: dockle
+  binname: dockle
+  visiblename: dockle
+  version: 0.4.15
+  origversion: 0.4.15-2
+  status: newest
+  summary: Container Image Linter for Security, Helping build the Best-Practice Docker Image
+  maintainers:
+    - aminvakil@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: dockle-bin
+  binname: dockle-bin
+  visiblename: dockle-bin
+  version: 0.4.15
+  origversion: 0.4.15-1
+  status: newest
+  summary: Container Image Linter for Security, Helping build the Best-Practice Docker Image, Easy to start
+  maintainers:
+    - sysroot@aur
+  licenses:
+    - AGPL
