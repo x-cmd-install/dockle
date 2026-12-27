@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-27 | 0 | 3 | 4 | 0 | 0 | 8 |
-| 90d | 2026-09-27 | 0 | 3 | 4 | 0 | 0 | 8 |
-| last180d | 2026-06-29 | 0 | 15 | 13 | 0 | 0 | 15 |
-| 360d | 2025-12-31 | 0 | 18 | 14 | 0 | 1 | 19 |
-| last720d | 2025-01-05 | 1 | 24 | 14 | 1 | 9 | 27 |
+| 30d | 2026-11-27 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 3 | 4 | 0 | 0 | 8 |
+| 90d | 2026-09-28 | 0 | 3 | 4 | 0 | 0 | 8 |
+| last180d | 2026-06-30 | 0 | 15 | 13 | 0 | 0 | 15 |
+| 360d | 2026-01-01 | 0 | 18 | 14 | 0 | 1 | 19 |
+| last720d | 2025-01-06 | 1 | 19 | 14 | 1 | 9 | 27 |
 
 ## Release assets
 
@@ -93,14 +93,6 @@ Lowest-scoring checks:
 | [dockle_0.4.15_macOS-64bit.tar.gz](https://github.com/goodwithtech/dockle/releases/download/v0.4.15/dockle_0.4.15_macOS-64bit.tar.gz) | 7.3 MiB | `native/darwin/x64` |
 | [dockle_0.4.15_macOS-ARM64.tar.gz](https://github.com/goodwithtech/dockle/releases/download/v0.4.15/dockle_0.4.15_macOS-ARM64.tar.gz) | 6.9 MiB | `native/darwin/arm64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/dockle). **12** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.4.15` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dockle lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dockle` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +102,4 @@ Install metadata for dockle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:51:36Z._
